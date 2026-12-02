@@ -33,6 +33,8 @@ Your agent updates memory when it learns something durable. You can also teach i
 
 The agent decides where the lesson belongs and commits the update to MemFS. Run `/memory` in the CLI or inspect `$MEMORY_DIR` directly to review what it saved.
 
+In the [Letta web app](https://chat.letta.com), select **Memory** in the chat header to open the agent’s Memory view. From there you can inspect the memory graph, browse and edit `persona.md` and other MemFS files directly, review Git commit history and diffs, and edit memory policy settings without using the CLI.
+
 ## Dreaming
 
 Dreaming uses background subagents to review recent conversations, consolidate useful lessons, and update memory without interrupting your active work.
